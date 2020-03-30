@@ -4,7 +4,7 @@
 
 A short introduction to papercads.
 
- 
+ ![](images/empty_start_screen.png)
 
 ## About Papercads
 
